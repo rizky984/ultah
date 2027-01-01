@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Love ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff5f7;
+    color: #704253;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background: rgba(255,255,255,.92);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 3px 15px #a95b7510;
+}
+
+nav h2 {
+    font-family: 'Playfair Display', serif;
+    color: #bd6481;
+    font-size: 21px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #bd6481;
+    font-size: 13px;
+}
+
+/* GENERAL */
+
+section {
+    min-height: 90vh;
+    padding: 80px 7%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    scroll-margin-top: 65px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 8vw, 75px);
+    color: #9e4e6c;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: #bd6481;
+    margin-bottom: 20px;
+}
+
+.small {
+    color: #c77c96;
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.description {
+    max-width: 520px;
+    margin: 15px auto 30px;
+    color: #876c77;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    border-radius: 40px;
+    background: #c87591;
+    color: white;
+    text-decoration: none;
+    margin-top: 25px;
+    transition: .3s;
+    box-shadow: 0 8px 20px #dca0b555;
+}
+
+.btn:hover {
+    background: #a94e70;
+    transform: translateY(-4px);
+}
+
+.divider {
+    width: 70px;
+    height: 3px;
+    background: #e7a5bb;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* SECTION 1 */
+
+#home {
+    background:
+    radial-gradient(circle at top left,#ffd9e5,transparent 45%),
+    linear-gradient(135deg,#fff5f7,#f9dce6);
+    min-height: 95vh;
+}
+
+.home-content {
+    max-width: 650px;
+}
+
+.home-content .bottom {
+    margin-top: 40px;
+    font-size: 12px;
+    color: #bd8295;
+}
+
+/* SECTION 2 */
+
+#memories {
+    background: #fff9fa;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+    max-width: 750px;
+    width: 100%;
+    margin: 35px auto;
+}
+
+.photo {
+    background: white;
+    padding: 12px 12px 22px;
+    border-radius: 5px;
+    box-shadow: 0 10px 25px #ad728122;
+    transform: rotate(-2deg);
+    transition: .3s;
+}
+
+.photo:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.photo:hover {
+    transform: rotate(0) scale(1.04);
+}
+
+.photo img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.photo p {
+    font-family: 'Playfair Display',serif;
+    margin-top: 12px;
+    color: #a45e79;
+}
+
+/* SECTION 3 */
+
+#birthday {
+    background: linear-gradient(135deg,#fce4ec,#fff7f9);
+}
+
+.birthday-card {
+    max-width: 650px;
+    padding: 40px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px #ad728122;
+}
+
+.birthday-photo {
+    width: 220px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 120px 120px 20px 20px;
+    margin: 20px 0;
+    border: 6px solid #f9dce6;
+}
+
+.birthday-card p {
+    font-size: 14px;
+    line-height: 2;
+    margin: 18px 0;
+    color: #826c75;
+}
+
+/* SECTION 4 */
+
+#letter {
+    background: #fff9fa;
+}
+
+.letter {
+    max-width: 650px;
+    width: 100%;
+    text-align: left;
+    background: #fffdf9;
+    padding: 45px;
+    margin: 30px auto;
+    border: 1px solid #f1d8df;
+    box-shadow: 0 10px 30px #ad728122;
+    line-height: 2.2;
+    color: #795b67;
+}
+
+.letter p {
+    margin-bottom: 20px;
+}
+
+/* SECTION 5 */
+
+#moments {
+    background: linear-gradient(135deg,#fff5f7,#f8dce6);
+}
+
+.moments {
+    max-width: 750px;
+    width: 100%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 18px;
+}
+
+.moments img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px #ad728122;
+    transition: .3s;
+}
+
+.moments img:hover {
+    transform: scale(1.04);
+}
+
+.quote {
+    max-width: 500px;
+    margin: 30px auto;
+    font-family: 'Playfair Display',serif;
+    font-size: 22px;
+    font-style: italic;
+    color: #ae6480;
+    line-height: 1.8;
+}
+
+/* SECTION 6 */
+
+#forever {
+    background:
+    radial-gradient(circle,#ffe0e9,#f8cadb,#fff4f7);
+}
+
+.big-heart {
+    font-size: 80px;
+    color: #d77b98;
+    margin: 25px;
+    animation: heartbeat 1.3s infinite;
+}
+
+@keyframes heartbeat {
+    0%,100% {transform:scale(1);}
+    50% {transform:scale(1.2);}
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    background: #fff;
+    padding: 25px;
+    color: #bd8295;
+    font-size: 12px;
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+    nav {
+        padding: 15px 5%;
+    }
+
+    nav h2 {
+        font-size: 17px;
+    }
+
+    section {
+        padding: 60px 5%;
+    }
+
+    .gallery {
+        gap: 12px;
+    }
+
+    .photo img {
+        height: 150px;
+    }
+
+    .birthday-card {
+        padding: 25px 18px;
+    }
+
+    .letter {
+        padding: 25px;
+    }
+
+    .moments img {
+        height: 180px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <h2>♡ For My Love</h2>
+    <a href="#home">Home ♡</a>
+</nav>
+
+
+<!-- 1. WELCOME PAGE -->
+
+<section id="home">
+
+    <div class="home-content">
+
+        <p class="small">A LITTLE SURPRISE FOR YOU</p>
+
+        <h1>Something<br>Special Is Waiting</h1>
+
+        <div class="divider"></div>
+
+        <p class="description">
+            Aku punya sesuatu yang ingin aku tunjukkan.
+            Sebuah hadiah kecil yang dibuat dengan
+            sepenuh hati untuk seseorang yang spesial.
+        </p>
+
+        <a href="#memories" class="btn">
+            Open Your Gift ♡
+        </a>
+
+        <p class="bottom">
+            Made with love, just for you.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- 2. OUR MEMORIES -->
+
+<section id="memories">
+
+    <p class="small">A COLLECTION OF LOVE</p>
+
+    <h1>Our Little Memories</h1>
+
+    <p class="description">
+        Beberapa foto, banyak cerita,
+        dan kenangan yang selalu ingin aku ingat.
+    </p>
+
+    <div class="gallery">
+
+        <div class="photo">
+            <img src="images/images7.jpeg" alt="Foto kenangan 1">
+            <p>Our First Memory ♡</p>
+        </div>
+
+        <div class="photo">
+            <img src="images/images1.jpeg" alt="Foto kenangan 2">
+            <p>Beautiful Day</p>
+        </div>
+
+        <div class="photo">
+            <img src="images/images6.jpeg" alt="Foto kenangan 3">
+            <p>Just You & Me</p>
+        </div>
+
+        <div class="photo">
+            <img src="images/images10.jpeg" alt="Foto kenangan 4">
+            <p>My Favorite Person</p>
+        </div>
+
+    </div>
+
+    <a href="#birthday" class="btn">
+        Next Surprise ♡
+    </a>
+
+</section>
+
+
+<!-- 3. BIRTHDAY WISHES -->
+
+<section id="birthday">
+
+    <div class="birthday-card">
+
+        <p class="small">TODAY IS YOUR SPECIAL DAY</p>
+
+        <h1>Happy Birthday!</h1>
+
+        <h2>To My Favorite Person ♡</h2>
+
+        <img class="birthday-photo"
+             src="images/images2.jpeg"
+             alt="Foto pasangan">
+
+        <p>
+            Selamat ulang tahun, sayangku.
+            Hari ini adalah hari yang begitu spesial,
+            karena seseorang yang sangat berarti
+            dalam hidupku sedang merayakan hari lahirnya.
+        </p>
+
+        <p>
+            Semoga di umur yang baru ini,
+            semua impianmu bisa menjadi kenyataan.
+            Semoga kebahagiaan selalu menemanimu,
+            dan semua hal baik datang menghampirimu.
+        </p>
+
+        <p>
+            Jangan pernah berhenti tersenyum,
+            karena senyummu adalah salah satu
+            hal favorit yang ingin selalu aku lihat.
+        </p>
+
+        <h2>I Love You Always ❤️</h2>
+
+    </div>
+
+    <a href="#letter" class="btn">
+        Read My Letter 💌
+    </a>
+
+</section>
+
+
+<!-- 4. LOVE LETTER -->
+
+<section id="letter">
+
+    <p class="small">A LETTER FROM MY HEART</p>
+
+    <h1>Dear My Love...</h1>
+
+    <div class="letter">
+
+        <p>
+            Untuk seseorang yang selalu punya
+            tempat spesial di hatiku,
+        </p>
+
+        <p>
+            Aku mungkin bukan orang yang paling sempurna.
+            Aku juga mungkin tidak selalu bisa memberikan
+            semua yang kamu inginkan.
+        </p>
+
+        <p>
+            Tapi satu hal yang ingin kamu tahu,
+            aku selalu bersyukur karena bisa mengenalmu
+            dan menjadi bagian dari perjalanan hidupmu.
+        </p>
+
+        <p>
+            Terima kasih karena sudah hadir,
+            terima kasih untuk setiap tawa,
+            setiap cerita, dan setiap momen
+            yang sudah kita lewati bersama.
+        </p>
+
+        <p>
+            Aku berharap perjalanan kita masih panjang.
+            Masih banyak tempat yang ingin kita kunjungi,
+            banyak cerita yang ingin kita buat,
+            dan banyak ulang tahun yang ingin kita rayakan bersama.
+        </p>
+
+        <p>With all my love,</p>
+
+        <h2>Your Favorite Person ❤️</h2>
+
+    </div>
+
+    <a href="#moments" class="btn">
+        One More Page ♡
+    </a>
+
+</section>
+
+
+<!-- 5. OUR MOMENTS -->
+
+<section id="moments">
+
+    <p class="small">EVERY PICTURE HAS A STORY</p>
+
+    <h1>Little Things,<br>Big Memories</h1>
+
+    <div class="moments">
+
+        <img src="images/images3.jpeg" alt="Moment 1">
+
+        <img src="images/images5.jpeg" alt="Moment 2">
+
+        <img src="images/images8.jpeg" alt="Moment 3">
+
+        <img src="images/images9.jpeg" alt="Moment 4">
+
+    </div>
+
+    <div class="quote">
+        "I don't need a perfect day,
+        as long as I have you in it."
+    </div>
+
+    <a href="#forever" class="btn">
+        Last Surprise ❤️
+    </a>
+
+</section>
+
+
+<!-- 6. FOREVER PAGE -->
+
+<section id="forever">
+
+    <p class="small">MY LAST MESSAGE FOR YOU</p>
+
+    <h1>Forever<br>With You ❤️</h1>
+
+    <div class="divider"></div>
+
+    <p class="description">
+        Selamat ulang tahun sekali lagi,
+        orang kesayanganku.
+    </p>
+
+    <p class="description">
+        Semoga hari ini menjadi salah satu
+        hari paling indah dalam hidupmu.
+        Jangan lupa bahagia, ya.
+    </p>
+
+    <h2>Thank You For Being You.</h2>
+
+    <div class="big-heart">♥</div>
+
+    <p class="description">
+        I love you, today, tomorrow, and always.
+    </p>
+
+    <a href="#home" class="btn">
+        Back To Beginning ♡
+    </a>
+
+</section>
+
+
+<footer>
+    Made with all my love ❤️
+    <br>
+    A little gift, especially for you.
+</footer>
+
+</body>
+</html>
